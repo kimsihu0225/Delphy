@@ -1,0 +1,25 @@
+{
+  "id": "./?delphy-app=mascot-20260508",
+  "name": "Delphy",
+  "short_name": "Delphy",
+  "description": "Delphy English learning app",
+  "start_url": "./index.html?delphy-app=mascot-20260508",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8e8c8",
+  "theme_color": "#24c8cf",
+  "icons": [
+    {
+      "src": "./assets/icons/delphy-current-mascot-20260508-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/delphy-current-mascot-20260508-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
